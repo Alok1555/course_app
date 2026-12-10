@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "@cap-js/sqlite": "^3.1.3",
+    "cds-plugin-ui5": "^0.17.0"
+  },
+  "dependencies": {
+    "@sap/cds": "^10.2.2"
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "scripts": {
+    "watch-courses-ui": "cds watch --open com.training.courses.coursesui/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "sapux": [
+    "app/courses-ui"
+  ]
+}
